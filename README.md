@@ -1,2 +1,1 @@
 # TermExtractor
-TermExtractor
